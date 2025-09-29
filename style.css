@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.body {
+    color: #fff;
+    background-color: #213F65;
+}
+
+.logo {
+    width: 100px;
+    height: 100 px;
+    display: flex;
+    justify-content: left;
+    background-color: #fff;
+    border-radius: 25px;
+}
+
+.navigation {
+    padding: 5px;
+    margin: 5px;
+    justify-content: center;
+    display: flex;
+}
+
+.menu {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    margin: 30px;
+    background-color: #356789;
+    border-radius: 10px;
+    border: 2px solid #000000;
+    font-family: roboto;
+}
+
+.div1 {
+    display: flex;
+    justify-content: center;
+}
+
+.image1{
+    width: 700px;
+    height: 450px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+}
+
+.p{
+    font-family:roboto; 
+    font-size: 25px;
+    padding: 5px;
+    margin: 20px;
+}
+
+ 
+.elenco{
+
+    font-family:roboto; 
+    font-weight: bold;
+    font-size: 25px;
+    padding: 5px;
+    
+}
+
+.lista{
+    font-family:roboto; 
+    font-size: 20px;
+    padding: 5px;
+    margin: 20px;
+
+}
+
+.image2{
+    width: 400px;
+    height: 300px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+}
+.primeiroparagrafo {
+    font-family: Roboto;
+    font-size: 20px;
+    background-color: #356789;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 30px;
+    font-weight: bold;
+}
+
